@@ -1,0 +1,38 @@
+SAALVAN BOTANIC GARDEN
+Task 2: Plant Selection
+
+1. Peepal
+Scientific name: *Ficus religiosa*
+Hindi name: पीपल
+Family: MORACEAE
+Accession: SBG-1998-0001
+Bed: A-01
+
+2. Banyan
+Scientific name: *Ficus benghalensis*
+Hindi name: बरगद
+Family: MORACEAE
+Accession: SBG-1998-0002
+Bed: A-01
+
+3. Neem
+Scientific name: *Azadirachta indica*
+Hindi name: नीम
+Family: MELIACEAE
+Accession: SBG-1998-0006
+Bed: A-02
+
+4. Tamarind
+Scientific name: *Tamarindus indica*
+Hindi name: इमली
+Family: FABACEAE
+Accession: SBG-1999-0031
+Bed: A-03
+Origin: Introduced from tropical Africa
+
+5. Golden shower
+Scientific name: *Cassia fistula*
+Hindi name: अमलतास
+Family: FABACEAE
+Accession: SBG-2001-0078
+Bed: A-04
